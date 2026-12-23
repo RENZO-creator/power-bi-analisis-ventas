@@ -15,7 +15,7 @@ El proyecto utiliza un archivo Excel que contiene:
 - 12 clientes.
 - 3 sucursales.
 
-[Descargar dataset original](Practica_01_PowerBI.xlsx)
+[Descargar dataset original](dataset-ventas.xlsx)
 
 ## Preguntas de negocio
 
